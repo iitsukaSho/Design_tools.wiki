@@ -4,4 +4,6 @@
 ***
 brunch ： `namecard/script`
 
-how to use : `readme.txt`
+dir : `namecard/`
+
+how to use : `namecard/README.md`
