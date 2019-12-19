@@ -6,5 +6,8 @@ brunch ： `namecard/script`
 dir : `namecard/`  
 how to use : `namecard/README.md`  
 https://github.com/iitsukaSho/Design_tools/blob/master/namecard/README.md  
-capture :
+capture01 : create namecard
 ![名刺一括作成 使い方](https://user-images.githubusercontent.com/20057585/32535064-da659932-c49b-11e7-8971-849a53787f0f.gif)
+
+capture02 : create csv
+![CSV生成用 スプレッドシート](https://user-images.githubusercontent.com/20057585/71149829-1eb54100-2273-11ea-98e2-56f60124df1c.png)
